@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KRAFTWERK — премиальный автосервис и детейлинг в Москве</title>
+  <meta name="description" content="Демонстрационный сайт московского автосервиса для BMW, Mercedes-Benz, Audi, Lexus и Toyota. Диагностика, ТО и детейлинг с калькулятором стоимости.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="KRAFTWERK — автосервис и детейлинг">
+  <meta property="og:description" content="Демонстрационный проект автосервиса с интерактивным расчётом стоимости.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1728446229259-b6ec0af65829?w=1200&auto=format">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header" id="header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="Kraftwerk, на главную">KRAFTWERK<span>.</span></a>
+      <button class="menu-button" aria-expanded="false" aria-controls="nav" type="button">Меню</button>
+      <nav id="nav" aria-label="Главное меню">
+        <a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#work">Наши работы</a><a href="#about">О сервисе</a><a href="#booking">Контакты</a>
+      </nav>
+      <a class="button header-cta" href="#booking">Записаться <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-label="Kraftwerk">
+      <img class="hero-photo" id="hero-photo" src="https://images.unsplash.com/photo-1728446229259-b6ec0af65829?w=1920&amp;q=85&amp;auto=format" alt="Чёрный BMW в затемнённом гараже" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Москва / Автосервис и детейлинг</p>
+          <h1>Инженерная<br>точность.<br>Безупречный<br>вид<span>.</span></h1>
+          <p>Обслуживание и детейлинг немецких и японских автомобилей. Согласовываем стоимость до начала работ.</p>
+          <div class="actions"><a class="button" href="#calculator">Рассчитать стоимость <span aria-hidden="true">↗</span></a><a class="button ghost" href="#work">Смотреть работы <span aria-hidden="true">↓</span></a></div>
+        </div>
+        <div class="hero-bottom">
+          <div class="slide-controls" role="group" aria-label="Выбор фотографии">
+            <button type="button" aria-pressed="true" aria-label="BMW">01</button><button type="button" aria-pressed="false" aria-label="Lexus">02</button><button type="button" aria-pressed="false" aria-label="Porsche">03</button>
+          </div>
+          <span id="hero-caption" class="eyebrow" aria-live="polite">BMW M4 / Техническое обслуживание</span>
+        </div>
+      </div>
+    </section>
+    <div class="brands"><div class="wrap" aria-label="Марки автомобилей">
+      <span>BMW</span><span>MERCEDES-BENZ</span><span>AUDI</span><span>PORSCHE</span><span>LEXUS</span><span>TOYOTA</span><span>INFINITI</span><span>MAZDA</span><span>NISSAN</span><span>VOLKSWAGEN</span>
+    </div></div>
+    <section class="section light" id="services"><div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Услуги</p><h2>Всё, что нужно<br>вашему автомобилю.</h2></div><p>Плановое ТО, поиск неисправностей и уход за кузовом и салоном в одном месте.</p></div>
+      <div class="bento services-grid" id="services-grid"></div>
+    </div></section>
+    <section class="section dark" id="offers"><div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Комплексы</p><h2>С чего начать</h2></div><p>Три готовых набора работ для первого визита и планового обслуживания.</p></div>
+      <div class="bento offers" id="offers-grid"></div>
+    </div></section>
+    <section class="section light" id="prices"><div class="wrap split">
+      <div><p class="eyebrow">Прайс</p><h2>Прозрачные цены.<br>До начала работ.</h2><p class="muted">Стоимость зависит от модели и состояния автомобиля. Цены автосервиса указаны за работы. Базовые цены детейлинга рассчитаны для седанов.</p></div>
+      <div class="panel"><div class="tabs" role="group" aria-label="Категории прайса"><button type="button" aria-pressed="true">Автосервис</button><button type="button" aria-pressed="false">Детейлинг</button><button type="button" aria-pressed="false">Защита кузова</button></div><div id="price-list" aria-live="polite"></div></div>
+    </div></section>
+    <section class="section dark" id="calculator"><div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Калькулятор</p><h2>Узнайте стоимость<br>обслуживания за минуту.</h2></div><p>Выберите автомобиль и работы. Сумма обновится сразу.</p></div>
+      <div class="calc split">
+        <div class="panel">
+          <div class="fields">
+            <label>Марка<select id="make"></select></label>
+            <label>Модель<select id="model"></select></label>
+            <label>Класс кузова<select id="body-type"><option value="1">Седан / купе / хэтчбек</option><option value="1.2">Кроссовер</option><option value="1.35">Внедорожник / минивэн</option></select></label>
+          </div>
+          <fieldset><legend>Выберите работы</legend><div class="tabs calc-tabs" role="group" aria-label="Категории работ"><button type="button" aria-pressed="true">Автосервис</button><button type="button" aria-pressed="false">Детейлинг</button><button type="button" aria-pressed="false">Защита кузова</button><button type="button" aria-pressed="false">Комплексы</button></div><div id="checks"></div></fieldset>
+        </div>
+        <div class="panel estimate">
+          <p class="eyebrow">Предварительная смета</p><h3 id="estimate-car"></h3>
+          <ul id="estimate-lines"></ul><div class="total" id="estimate-total" role="status">0 ₽</div>
+          <p class="muted">Расходники для ТО рассчитываются отдельно. Для детейлинга и защиты кузова цены выше на 20% для кроссоверов и на 35% для внедорожников и минивэнов.</p>
+          <a class="button" id="book-estimate" href="#booking">Перенести расчёт в заявку <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div></section>
+    <section class="section light" id="work"><div class="wrap">
+      <div class="section-head"><div><p class="eyebrow">Галерея</p><h2>Результат в деталях.</h2></div><p>Примеры работ для демонстрационного проекта. Фотографии иллюстрируют концепцию сервиса.</p></div>
+      <div class="bento work-grid" id="work-grid"></div>
+    </div></section>
+    <section class="section dark" id="about"><div class="wrap split about">
+      <img src="https://images.unsplash.com/photo-1504222490345-c075b6008014?w=1100&amp;q=85&amp;auto=format" alt="Мастер осматривает моторный отсек автомобиля" loading="lazy" decoding="async">
+      <div><p class="eyebrow">О техцентре</p><h2>Мы знаем, что у вас под капотом.</h2><p class="muted">От плановой замены масла до комплексной защиты кузова.</p>
+        <div class="bento principles">
+          <div class="panel"><h3>Смета заранее</h3><p>Утверждаем список работ и цену.</p></div><div class="panel"><h3>Фотоотчёт</h3><p>Показываем, что требует внимания.</p></div>
+          <div class="panel"><h3>Запчасти</h3><p>Подбираем варианты под бюджет.</p></div><div class="panel"><h3>Один мастер</h3><p>Сопровождает автомобиль от приёмки до выдачи.</p></div>
+        </div>
+      </div>
+    </div></section>
+    <section class="section light" id="process"><div class="wrap"><h2>Как проходит обслуживание</h2>
+      <ol class="bento steps">
+        <li class="panel"><h3>Заявка</h3><p>Выбираете услугу и удобное время.</p></li><li class="panel"><h3>Осмотр</h3><p>Мастер оценивает состояние автомобиля.</p></li><li class="panel"><h3>Согласование</h3><p>Получаете список работ и смету.</p></li><li class="panel"><h3>Выдача</h3><p>Принимаете автомобиль и получаете рекомендации.</p></li>
+      </ol>
+    </div></section>
+    <section class="section dark" id="faq"><div class="wrap split"><h2>Частые вопросы</h2><div class="faq">
+      <details><summary>Можно ли приехать со своими запчастями?</summary><p>Да, если детали подходят автомобилю. При записи назовите марку, модель и номера деталей.</p></details>
+      <details><summary>Сколько времени занимает ТО?</summary><p>Время зависит от модели и перечня работ. При согласовании сметы мастер сообщит, когда можно забрать машину.</p></details>
+      <details><summary>Можно ли совместить ТО и детейлинг?</summary><p>Да. Выберите обе услуги при записи, чтобы мастер спланировал работы в одном визите.</p></details>
+      <details><summary>Как рассчитывается окончательная стоимость?</summary><p>Мастер осматривает автомобиль, уточняет список работ и расходников, затем согласовывает с вами смету.</p></details>
+      <details><summary>Чем керамика отличается от защитной плёнки?</summary><p>Керамика облегчает уход за кузовом. Полиуретановая плёнка помогает защитить покрытие от мелких сколов и царапин.</p></details>
+      <details><summary>Нужно ли записываться заранее?</summary><p>Предварительная запись помогает подобрать время и подготовить расходники для вашей модели.</p></details>
+    </div></div></section>
+    <section class="section light" id="booking"><div class="wrap split">
+      <div><p class="eyebrow">Запись</p><h2>Ваш автомобиль заслуживает большего.</h2>
+        <p>Москва, запад города · ежедневно с 09:00 до 21:00</p>
+        <div class="map" aria-label="Условная схема западной части Москвы"><span>ЗАПАД МОСКВЫ</span><strong>●</strong><small>Условная схема</small></div>
+        <button class="button ghost" type="button" data-contact>Telegram / WhatsApp <span aria-hidden="true">↗</span></button>
+      </div>
+      <form class="panel booking" id="booking-form">
+        <h3>Записаться на обслуживание</h3>
+        <p class="muted">Демонстрационная форма. Используйте тестовые данные, отправка отключена.</p>
+        <div class="fields">
+          <label>Имя<input name="name" required placeholder="Алексей"></label>
+          <label>Телефон<input name="phone" type="tel" inputmode="tel" required placeholder="+7 (000) 000-00-00" aria-describedby="phone-help"><small id="phone-help">Введите 10 или 11 цифр</small></label>
+          <label>Марка и модель<input name="car" required placeholder="BMW 5 Series"></label>
+          <label>Услуга<input name="service" required placeholder="Замена масла"></label>
+        </div>
+        <label>Комментарий<textarea name="comment" rows="3" placeholder="Например, удобное время для визита"></textarea></label>
+        <button class="button" type="submit" disabled>Записаться на обслуживание <span aria-hidden="true">↗</span></button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="dark"><div class="wrap footer-inner"><a class="logo" href="#top">KRAFTWERK<span>.</span></a><p>Демонстрационный проект для портфолио · <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Фото Unsplash</a></p><a href="#top">Наверх ↑</a></div></footer>
+  <a class="button mobile-book" href="#booking">Записаться <span aria-hidden="true">↗</span></a>
+  <button class="floating" type="button" data-contact aria-label="Связь через Telegram или WhatsApp" title="Telegram / WhatsApp"><i data-lucide="message-circle" aria-hidden="true">↗</i></button>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <button class="close" type="button" aria-label="Закрыть" autofocus>×</button>
+    <h3 id="dialog-title"></h3><div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
